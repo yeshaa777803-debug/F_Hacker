@@ -1,7 +1,14 @@
+[workspace]
+resolver = "2"
+members = [".", "crates/security-core", "crates/model-core"]
+
 [package]
-name = "security-core"
+name = "yesh-ai"
 version = "0.1.0"
 edition = "2021"
 license = "MIT OR Apache-2.0"
+description = "Independent, local-first cybersecurity research assistant"
 
 [dependencies]
+security-core = { path = "crates/security-core" }
+model-core = { path = "crates/model-core" }
